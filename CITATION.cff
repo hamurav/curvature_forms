@@ -6,7 +6,7 @@ title: >-
   Curvature-form algebras on partial flag manifolds. I: computational data
   and verification scripts
 type: software
-version: "1.0"
+version: "1.0.1"
 repository-code: "https://github.com/hamurav/curvature_forms"
 authors:
   - family-names: Nenashev
