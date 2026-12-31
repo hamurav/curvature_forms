@@ -1,0 +1,92 @@
+Root system, number of positive roots, independent sets, distinct weights, zero-sum subsets
+A2 3 7 7 10
+B2 4 11 12 24
+G2 6 22 31 172
+A3 6 38 38 152
+B3 9 114 136 3664
+C3 9 114 135 3600
+intervals (2, 2, 1, 1) 32
+intervals (3, 2, 1, 1) 32
+intervals (2, 3, 1, 1) 32
+intervals (3, 3, 1, 1) 26
+team and Schur supports 211 16 16
+team and Schur supports 221 51 51
+team and Schur supports 321 126 126
+team and Schur supports 421 266 266
+team and Schur supports 331 393 393
+team and Schur supports 222 230 230
+team and Schur supports 322 757 757
+team and Schur supports 2111 124 124
+team and Schur supports 3111 314 314
+team and Schur supports 4111 679 679
+team and Schur supports 2211 544 544
+team and Schur supports 21111 1270 1270
+path 222 45 46 missing {((1, 1), (3, 1), (1, 1))}
+team and Schur supports 111 7 7
+team and Schur supports 311 30 30
+team and Schur supports 411 50 50
+team and Schur supports 511 77 77
+team and Schur supports 521 504 504
+team and Schur supports 431 1016 1016
+team and Schur supports 3211 1776 1776
+team and Schur supports 2221 3105 3105
+team and Schur supports 611 112 112
+team and Schur supports 1111 38 38
+team and Schur supports 11111 291 291
+All degree-two flag coefficients agree with the formula in Section 6.
+Flag and exact-ideal vectors agree for (b,1,1), 1 <= b <= 5.
+Graded deletion-contraction holds for (2,2,1,1).
+four-cycle 1331 and deletion 1083 690
+sizes, graph, prime, ranks, sum / Schur support
+211 complete 65521  1,2,4,5,3,1  16 / 16 MATCH
+211 complete 32749  1,2,4,5,3,1  16 / 16 MATCH
+221 complete 65521  1,2,5,8,12,11,8,3,1  51 / 51 MATCH
+221 complete 32749  1,2,5,8,12,11,8,3,1  51 / 51 MATCH
+321 complete 65521  1,2,5,9,15,21,24,22,15,8,3,1  126 / 126 MATCH
+321 complete 32749  1,2,5,9,15,21,24,22,15,8,3,1  126 / 126 MATCH
+421 complete 65521  1,2,5,9,16,24,35,40,43,37,27,15,8,3,1  266 / 266 MATCH
+421 complete 32749  1,2,5,9,16,24,35,40,43,37,27,15,8,3,1  266 / 266 MATCH
+331 complete 65521  1,2,5,10,18,28,43,53,62,59,49,32,19,8,3,1  393 / 393 MATCH
+331 complete 32749  1,2,5,10,18,28,43,53,62,59,49,32,19,8,3,1  393 / 393 MATCH
+222 complete 65521  1,2,6,10,20,27,41,43,42,23,11,3,1  230 / 230 MATCH
+222 complete 32749  1,2,6,10,20,27,41,43,42,23,11,3,1  230 / 230 MATCH
+322 complete 65521  1,2,6,11,22,35,56,77,104,120,125,96,60,27,11,3,1  757 / 757 MATCH
+322 complete 32749  1,2,6,11,22,35,56,77,104,120,125,96,60,27,11,3,1  757 / 757 MATCH
+2111 complete 65521  1,3,7,13,21,27,28,17,6,1  124 / 124 MATCH
+2111 complete 32749  1,3,7,13,21,27,28,17,6,1  124 / 124 MATCH
+3111 complete 65521  1,3,7,14,24,37,50,59,57,38,17,6,1  314 / 314 MATCH
+3111 complete 32749  1,3,7,14,24,37,50,59,57,38,17,6,1  314 / 314 MATCH
+4111 complete 65521  1,3,7,14,25,40,60,81,100,110,104,72,38,17,6,1  679 / 679 MATCH
+4111 complete 32749  1,3,7,14,25,40,60,81,100,110,104,72,38,17,6,1  679 / 679 MATCH
+2211 complete 65521  1,3,8,16,30,48,70,91,102,90,55,23,6,1  544 / 544 MATCH
+2211 complete 32749  1,3,8,16,30,48,70,91,102,90,55,23,6,1  544 / 544 MATCH
+21111 complete 65521  1,4,11,24,46,79,121,169,212,229,198,120,45,10,1  1270 / 1270 MATCH
+21111 complete 32749  1,4,11,24,46,79,121,169,212,229,198,120,45,10,1  1270 / 1270 MATCH
+222 path 65521  1,2,6,8,12,8,6,2,1  46 / 46 MATCH
+222 path 32749  1,2,6,8,12,8,6,2,1  46 / 46 MATCH
+232 path 65521  1,2,6,11,20,28,34,28,21,12,6,2,1  172 / 172 MATCH
+232 path 32749  1,2,6,11,20,28,34,28,21,12,6,2,1  172 / 172 MATCH
+1221 path 65521  1,3,8,14,19,15,9,3,1  73 / 73 MATCH
+1221 path 32749  1,3,8,14,19,15,9,3,1  73 / 73 MATCH
+2211 del 65521  1,3,8,16,30,46,66,76,73,45,20,5,1  390 / 390 MATCH
+2211 del 32749  1,3,8,16,30,46,66,76,73,45,20,5,1  390 / 390 MATCH
+221 contract 65521  1,2,5,8,14,18,24,25,26,17,10,3,1  154 / 154 MATCH
+221 contract 32749  1,2,5,8,14,18,24,25,26,17,10,3,1  154 / 154 MATCH
+111 complete 65521  1,2,3,1  7 / 7 MATCH
+111 complete 32749  1,2,3,1  7 / 7 MATCH
+311 complete 65521  1,2,4,6,8,5,3,1  30 / 30 MATCH
+311 complete 32749  1,2,4,6,8,5,3,1  30 / 30 MATCH
+411 complete 65521  1,2,4,6,9,11,8,5,3,1  50 / 50 MATCH
+411 complete 32749  1,2,4,6,9,11,8,5,3,1  50 / 50 MATCH
+511 complete 65521  1,2,4,6,9,12,15,11,8,5,3,1  77 / 77 MATCH
+511 complete 32749  1,2,4,6,9,12,15,11,8,5,3,1  77 / 77 MATCH
+521 complete 65521  1,2,5,9,16,25,38,52,63,69,68,59,43,27,15,8,3,1  504 / 504 MATCH
+521 complete 32749  1,2,5,9,16,25,38,52,63,69,68,59,43,27,15,8,3,1  504 / 504 MATCH
+431 complete 65521  1,2,5,10,19,31,50,73,97,120,134,133,118,93,62,37,19,8,3,1  1016 / 1016 MATCH
+431 complete 32749  1,2,5,10,19,31,50,73,97,120,134,133,118,93,62,37,19,8,3,1  1016 / 1016 MATCH
+3211 complete 65521  1,3,8,17,33,57,92,135,187,237,276,273,224,138,65,23,6,1  1776 / 1776 MATCH
+3211 complete 32749  1,3,8,17,33,57,92,135,187,237,276,273,224,138,65,23,6,1  1776 / 1776 MATCH
+2221 complete 65521  1,3,9,19,39,69,116,176,255,338,421,471,468,370,222,92,29,6,1  3105 / 3105 MATCH
+2221 complete 32749  1,3,9,19,39,69,116,176,255,338,421,471,468,370,222,92,29,6,1  3105 / 3105 MATCH
+All recomputed pivots match the saved witnesses.
+All checks passed.

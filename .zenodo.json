@@ -1,0 +1,14 @@
+{
+  "title": "Curvature-form algebras on partial flag manifolds. I: computational data and verification scripts",
+  "upload_type": "software",
+  "description": "Inputs, Python and C++ programs, pivot data and verification log for the computations in Section 13 of the paper \"Curvature-form algebras on partial flag manifolds. I\" by G. Nenashev, A. Postnikov, B. Shapiro, M. Shapiro and A. Vaintrob: exact Hilbert series of curvature-form algebras for 25 flag manifolds and graphs, certified by rank computations modulo 65521 and 32749 and integer Schur counts.",
+  "creators": [
+    {"name": "Nenashev, Gleb"},
+    {"name": "Postnikov, Alexander"},
+    {"name": "Shapiro, Boris"},
+    {"name": "Shapiro, Michael"},
+    {"name": "Vaintrob, Arkady"}
+  ],
+  "license": "MIT",
+  "keywords": ["partial flag manifolds", "curvature forms", "Chern forms", "Hilbert series", "computer-assisted proof"]
+}
